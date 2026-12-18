@@ -3,16 +3,19 @@
 *{box-sizing:border-box}body{margin:0;background:#f6f7fc;color:#20263a;font:14px "Segoe UI",Arial,sans-serif;--purple:#6749e7;--line:#e6e8f1;--gray:#707991}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #dee1ec;background:white;border-radius:9px;padding:10px 13px;min-width:0}button,select{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;white-space:nowrap}button:hover,tr:hover td{background:#f7f6ff}button:focus-visible,input:focus,select:focus,textarea:focus{outline:2px solid #ab9fff}svg{width:19px;height:19px;flex:none;vertical-align:middle}.primary{background:var(--purple);color:white;border-color:transparent;padding:12px 18px}.primary:hover{background:#5234cc}.flat{background:transparent;border:0;padding:7px;color:var(--gray)}aside{position:fixed;inset:0 auto 0 0;width:252px;background:white;border-right:1px solid var(--line);padding:29px 17px 20px;display:flex;flex-direction:column;overflow:auto}.brand{font-size:24px;font-weight:750;letter-spacing:-1px;display:flex;align-items:center;gap:10px;margin:0 10px 38px}.brand svg{width:36px;height:36px;color:var(--purple)}.line,.row,header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}.row{justify-content:flex-start}.nav{width:100%;border:none;background:none;justify-content:flex-start;color:#566079;font-weight:500;padding:12px;gap:11px}.nav span,.clip{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.nav small{margin-left:auto;font-size:13px}.active{background:#efecff;color:#6042db;font-weight:600}.section{margin:24px 6px 5px 12px;color:var(--gray);font-size:11px;font-weight:700;letter-spacing:1.4px}.foot{margin-top:auto;padding-top:35px}.foot button{width:100%;font-size:13px}.local{border-top:1px solid var(--line);margin-top:14px;padding:18px 6px 0;font-size:13px;color:var(--gray)}main{margin-left:252px;padding:39px clamp(24px,3.4vw,64px);max-width:1700px}h1{font-size:29px;letter-spacing:-.8px;margin:0}h2{margin:0;font-size:21px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:29px 0 26px}.card,article{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 4px #17205003}.card{padding:21px 23px;color:#667089;font-weight:500}.card strong{display:block;font-size:32px;margin-top:7px;color:#1e2437}.art{width:82px;height:76px}article{overflow:hidden}.tools{padding:19px 21px;flex-wrap:wrap}.search{position:relative;width:min(350px,100%)}.search svg{position:absolute;top:11px;left:13px;color:#9098ae}.search input{width:100%;padding-left:41px}::placeholder{color:#9299ac}.scroll{overflow:auto}table{border-collapse:collapse;text-align:left;width:100%;white-space:nowrap}td,th{padding:16px 14px;border-block-start:1px solid var(--line)}th{background:#fafbfe;color:#737c93;font-size:13px;font-weight:600;padding-block:13px}td:first-child,th:first-child{padding-left:23px}td{font-size:13px}td b{font-size:14px;font-weight:600}td .clip{max-width:210px}td small{display:block;color:var(--gray);margin-top:4px;font-size:12px}.os{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#f1efff;color:var(--purple)}.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;background:#edf0f5;color:#697289;padding:5px 10px;border-radius:30px}.badge:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%}.on{background:#e4f8ef;color:#149668}footer{padding:17px 22px;border-top:1px solid var(--line);color:var(--gray);font-size:13px}dialog{border:none;border-radius:18px;padding:25px;width:min(540px,95vw);color:inherit}dialog::backdrop{background:#17183166}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:22px 0}label{display:grid;gap:6px;font-size:13px;font-weight:600;min-width:0}label>*{font-weight:400;width:100%}.wide{grid-column:1/-1}.danger{color:#c33653;margin-right:auto}.empty{text-align:center;padding:55px 10px;color:var(--gray)}[hidden]{display:none!important}
 @media(max-width:1050px){.art{width:56px}.card{padding:14px}.cards{gap:8px}aside{width:214px;padding-inline:10px}main{margin-left:214px;padding:24px 16px}}
 @media(max-width:800px){aside{position:static;width:auto;padding:14px}.brand{margin:0 0 12px}.section{margin:6px}.foot{padding:0}.local{display:none}#folders{display:flex;overflow:auto}.nav{width:auto;flex:none}.foot button{width:auto}main{margin:0;padding:18px 12px}h1{font-size:22px}header{flex-wrap:wrap}.cards{margin:17px 0}.art{display:none}.card{padding:12px 8px;font-size:12px}.card strong{font-size:24px}.tools{padding:12px}td,th{padding:11px}td:last-child{position:sticky;right:0;background:white}}
-#disks{display:grid;gap:12px}#disks:empty{display:none}td small{max-width:240px;white-space:normal;overflow-wrap:anywhere}textarea{resize:vertical}</style>
+#disks{display:grid;gap:12px}#disks:empty{display:none}td small{max-width:240px;white-space:normal;overflow-wrap:anywhere}textarea{resize:vertical}header,.actions{flex-wrap:wrap}#export{padding:12px 15px;color:#147651}#scope{width:100%}#summary{color:var(--gray);line-height:1.6}</style>
 <aside><div class="brand"><svg viewBox="0 0 36 36" fill="currentColor"><path d="M18 0 35 9 18 18 1 9Z M1 12 16.5 20.3V36L1 27Z M35 12 19.5 20.3V36L35 27Z"/></svg>VMbase</div>
 <div id="all"></div><div class="section line">ПАПКИ<button class="flat" data-add title="Создать папку" data-icon="plus"></button></div><div id="folders"></div><button data-add class="flat" style="color:var(--purple);margin-top:9px" data-icon="plus">Создать папку</button>
 <div class="foot"><button class="flat" id="clearDemo" data-icon="trash">Убрать примеры</button><div class="local row" data-icon="db">Данные в браузере</div></div></aside>
-<main><header><div class="row" style="min-width:0"><h1 class="clip" id="heading"></h1><button id="rename" class="flat" title="Изменить папку" data-icon="edit"></button></div><button class="primary" id="create" data-icon="plus">Добавить ВМ</button></header>
+<main><header><div class="row" style="min-width:0"><h1 class="clip" id="heading"></h1><button id="rename" class="flat" title="Изменить папку" data-icon="edit"></button></div><div class="row actions"><button id="export" data-icon="download">В Excel</button><button class="primary" id="create" data-icon="plus">Добавить ВМ</button></div></header>
 <div class="cards" id="stats"></div><article><div class="tools line"><div class="search" data-icon="search"><input type="search" id="query" placeholder="Поиск по имени, IP или ОС" aria-label="Поиск"></div><select id="filter" aria-label="Статус"><option value="">Все статусы</option><option>Работает</option><option>Выключена</option></select></div>
 <div class="scroll"><table><thead><tr><th>Виртуальная машина</th><th>IP-адрес</th><th>Статус</th><th>Ресурсы</th><th>Папка</th><th></th></tr></thead><tbody id="list"></tbody></table></div><div id="empty" class="empty" hidden></div><footer id="total"></footer></article></main>
 <dialog id="modal"><form id="editor"><div class="line"><h2 id="title"></h2><button type="button" class="flat" id="close" aria-label="Закрыть" data-icon="close"></button></div><div class="fields" id="fields"></div><div class="row" style="justify-content:flex-end"><button type="button" class="flat danger" id="remove">Удалить</button><button type="button" id="cancel">Отмена</button><button class="primary">Сохранить</button></div></form></dialog>
+<dialog id="exportDialog"><form id="exportForm"><h2>Выгрузка в Excel</h2>
+<label style="margin-top:20px">Что выгрузить<select id="scope"></select></label>
+<p id="summary"></p><div class="row" style="justify-content:flex-end"><button type="button" id="back">Отмена</button><button class="primary">Скачать .xlsx</button></div></form></dialog>
 <script>
-const $=id=>document.getElementById(id),paths={plus:'M12 5v14M5 12h14',close:'M5 5l14 14M19 5L5 19',folder:'M2 6q0-2 2-2h5l3 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6',edit:'M4 16 17 3q1-1 4 2l-1 2L7 20l-5 1zM15 5l4 4',trash:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7',db:'M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0'}
+const $=id=>document.getElementById(id),paths={download:'M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5',plus:'M12 5v14M5 12h14',close:'M5 5l14 14M19 5L5 19',folder:'M2 6q0-2 2-2h5l3 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6',edit:'M4 16 17 3q1-1 4 2l-1 2L7 20l-5 1zM15 5l4 4',trash:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7',db:'M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0'}
 const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>'
 document.querySelectorAll('[data-icon]').forEach(e=>e.insertAdjacentHTML('afterbegin',icon(e.dataset.icon)))
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -107,4 +110,98 @@ $('clearDemo').onclick=()=>{if(confirm('Удалить примеры? Созд�
 let vms=data.vms.filter(v=>!v.demo)
 save({vms,folders:data.folders.filter(f=>!f.demo||vms.some(v=>v.folder===f.id)).map(f=>({...f,demo:false}))},'*')}}
 render()
+const scope=$('scope'),exportDialog=$('exportDialog')
+function machinesFor(id){return data.vms.filter(vm=>id==='*'||vm.folder===id)}
+function showCount(){
+$('summary').textContent='Машин в файле: '+machinesFor(scope.value).length+'. Поиск и фильтр по статусу не ограничивают выгрузку.'
+}
+$('export').onclick=()=>{
+scope.replaceChildren(new Option('Вся инфраструктура','*'),...data.folders.map(f=>new Option(f.name,f.id)),new Option(none,''))
+scope.value=selected
+showCount()
+exportDialog.showModal()
+}
+scope.onchange=showCount
+$('back').onclick=()=>exportDialog.close()
+
+// ZIP with uncompressed UTF-8 XML entries. All package paths are ASCII.
+function zipWorkbook(files){
+const encoder=new TextEncoder(),parts=[],directory=[]
+let offset=0,size=0
+function bytes(...fields){
+const out=[]
+for(const [value,length] of fields)for(let i=0;i<length;i++)out.push((value>>>(8*i))&255)
+return new Uint8Array(out)
+}
+for(const [path,xml] of Object.entries(files)){
+const name=encoder.encode(path),body=encoder.encode(xml)
+let crc=-1
+for(const b of body){
+crc^=b
+for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)
+}
+const common=[[20,2],[0,2],[0,2],[0,2],[33,2],[~crc,4],[body.length,4],[body.length,4],[name.length,2],[0,2]]
+const header=bytes([0x04034b50,4],...common)
+const entry=bytes([0x02014b50,4],[20,2],...common,[0,2],[0,2],[0,2],[0,4],[offset,4])
+parts.push(header,name,body)
+directory.push(entry,name)
+offset+=header.length+name.length+body.length
+size+=entry.length+name.length
+}
+const count=directory.length/2
+return new Blob([...parts,...directory,bytes([0x06054b50,4],[0,4],[count,2],[count,2],[size,4],[offset,4],[0,2])],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})
+}
+function column(n){
+let result=''
+while(n){n--;result=String.fromCharCode(65+n%26)+result;n=Math.floor(n/26)}
+return result
+}
+function sheet(rows,widths){
+const cols=widths.map((w,i)=>'<col min="'+(i+1)+'" max="'+(i+1)+'" width="'+w+'" customWidth="1"/>').join('')
+const body=rows.map((row,r)=>'<row r="'+(r+1)+'"'+(r?'':' ht="32" customHeight="1"')+'>'+row.map((v,c)=>{
+const ref=column(c+1)+(r+1)
+if(typeof v==='number')return '<c r="'+ref+'"><v>'+v+'</v></c>'
+const value=esc(v).replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,'').replace(/_x([0-9a-f]{4})_/gi,'_x005F_x$1_')
+if(String(v??'').length>32767)throw Error('Текст в ячейке '+ref+' превышает лимит Excel в 32 767 символов.')
+return '<c r="'+ref+'" s="'+(r?2:1)+'" t="inlineStr"><is><t xml:space="preserve">'+value+'</t></is></c>'
+}).join('')+'</row>').join('')
+return '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>'+cols+'</cols><sheetData>'+body+'</sheetData><autoFilter ref="A1:'+column(widths.length)+rows.length+'"/></worksheet>'
+}
+function workbook(id){
+const machines=machinesFor(id),folders=[...data.folders,{id:'',name:none}].filter(f=>id==='*'||f.id===id)
+const names=new Map(folders.map(f=>[f.id,f.name]))
+const extra=machines.reduce((max,v)=>Math.max(max,v.disks?.length||0),0)
+const disks=Array.from({length:extra},(_,i)=>'Доп. диск '+(i+1)+', ГБ')
+const numeric=x=>x!==undefined&&x!==''&&Number.isFinite(+x)?+x:''
+const rows=[['Папка','Имя ВМ','Операционная система','IP-адрес','Статус','vCPU','ОЗУ, ГБ','Основной диск, ГБ',...disks,'Наряды','Заметки']]
+for(const v of machines)rows.push([names.get(v.folder)||none,v.name,v.os,v.ip,v.status,numeric(v.cpu),numeric(v.ram),numeric(v.disk),...disks.map((_,i)=>numeric(v.disks?.[i])),v.orders,v.notes])
+const stats=[['Папка','Всего ВМ','Работают','Выключены']]
+for(const f of folders){
+const group=machines.filter(v=>v.folder===f.id),running=group.filter(v=>v.status===on).length
+stats.push([f.name,group.length,running,group.length-running])
+}
+const ns='http://schemas.openxmlformats.org/',rel=ns+'officeDocument/2006/relationships',main=ns+'spreadsheetml/2006/main'
+const relationships=items=>'<Relationships xmlns="'+ns+'package/2006/relationships">'+items.map(([type,target],i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/'+type+'" Target="'+target+'"/>').join('')+'</Relationships>'
+const types={'workbook.xml':'sheet.main','worksheets/sheet1.xml':'worksheet','worksheets/sheet2.xml':'worksheet','styles.xml':'styles'}
+return zipWorkbook({
+'[Content_Types].xml':'<Types xmlns="'+ns+'package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>'+Object.entries(types).map(([file,type])=>'<Override PartName="/xl/'+file+'" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.'+type+'+xml"/>').join('')+'</Types>',
+'_rels/.rels':relationships([['officeDocument','xl/workbook.xml']]),
+'xl/workbook.xml':'<workbook xmlns="'+main+'" xmlns:r="'+rel+'"><sheets><sheet name="Машины" sheetId="1" r:id="rId1"/><sheet name="Папки" sheetId="2" r:id="rId2"/></sheets></workbook>',
+'xl/_rels/workbook.xml.rels':relationships([['worksheet','worksheets/sheet1.xml'],['worksheet','worksheets/sheet2.xml'],['styles','styles.xml']]),
+'xl/styles.xml':'<styleSheet xmlns="'+main+'"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><color rgb="FFFFFFFF"/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF6246CB"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFill="1" applyFont="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment wrapText="1"/></xf></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>',
+'xl/worksheets/sheet1.xml':sheet(rows,[24,26,30,24,18,10,12,20,...disks.map(()=>18),36,50]),
+'xl/worksheets/sheet2.xml':sheet(stats,[30,16,16,18])
+})
+}
+$('exportForm').onsubmit=e=>{
+e.preventDefault()
+try{
+const link=document.createElement('a')
+link.href=URL.createObjectURL(workbook(scope.value))
+link.download='VMbase-'+scope.selectedOptions[0].text.replace(/[\\/:*?"<>|]/g,'_')+'-'+new Date().toISOString().slice(0,10)+'.xlsx'
+link.click()
+setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+exportDialog.close()
+}catch(error){alert('Не удалось создать файл. '+error.message)}
+} 
 </script></html>
