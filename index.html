@@ -1,0 +1,81 @@
+﻿<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VMbase · Виртуальные машины</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fc;color:#20263a;font:14px "Segoe UI",Arial,sans-serif;--purple:#6749e7;--line:#e6e8f1;--gray:#707991}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #dee1ec;background:white;border-radius:9px;padding:10px 13px;min-width:0}button,select{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;white-space:nowrap}button:hover,tr:hover td{background:#f7f6ff}button:focus-visible,input:focus,select:focus,textarea:focus{outline:2px solid #ab9fff}svg{width:19px;height:19px;flex:none;vertical-align:middle}.primary{background:var(--purple);color:white;border-color:transparent;padding:12px 18px}.primary:hover{background:#5234cc}.flat{background:transparent;border:0;padding:7px;color:var(--gray)}aside{position:fixed;inset:0 auto 0 0;width:252px;background:white;border-right:1px solid var(--line);padding:29px 17px 20px;display:flex;flex-direction:column;overflow:auto}.brand{font-size:24px;font-weight:750;letter-spacing:-1px;display:flex;align-items:center;gap:10px;margin:0 10px 38px}.brand svg{width:36px;height:36px;color:var(--purple)}.line,.row,header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}.row{justify-content:flex-start}.nav{width:100%;border:none;background:none;justify-content:flex-start;color:#566079;font-weight:500;padding:12px;gap:11px}.nav span,.clip{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.nav small{margin-left:auto;font-size:13px}.active{background:#efecff;color:#6042db;font-weight:600}.section{margin:24px 6px 5px 12px;color:var(--gray);font-size:11px;font-weight:700;letter-spacing:1.4px}.foot{margin-top:auto;padding-top:35px}.foot button{width:100%;font-size:13px}.local{border-top:1px solid var(--line);margin-top:14px;padding:18px 6px 0;font-size:13px;color:var(--gray)}main{margin-left:252px;padding:39px clamp(24px,3.4vw,64px);max-width:1700px}h1{font-size:29px;letter-spacing:-.8px;margin:0}h2{margin:0;font-size:21px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:29px 0 26px}.card,article{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 4px #17205003}.card{padding:21px 23px;color:#667089;font-weight:500}.card strong{display:block;font-size:32px;margin-top:7px;color:#1e2437}.art{width:82px;height:76px}article{overflow:hidden}.tools{padding:19px 21px;flex-wrap:wrap}.search{position:relative;width:min(350px,100%)}.search svg{position:absolute;top:11px;left:13px;color:#9098ae}.search input{width:100%;padding-left:41px}::placeholder{color:#9299ac}.scroll{overflow:auto}table{border-collapse:collapse;text-align:left;width:100%;white-space:nowrap}td,th{padding:16px 14px;border-block-start:1px solid var(--line)}th{background:#fafbfe;color:#737c93;font-size:13px;font-weight:600;padding-block:13px}td:first-child,th:first-child{padding-left:23px}td{font-size:13px}td b{font-size:14px;font-weight:600}td .clip{max-width:210px}td small{display:block;color:var(--gray);margin-top:4px;font-size:12px}.os{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#f1efff;color:var(--purple)}.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;background:#edf0f5;color:#697289;padding:5px 10px;border-radius:30px}.badge:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%}.on{background:#e4f8ef;color:#149668}footer{padding:17px 22px;border-top:1px solid var(--line);color:var(--gray);font-size:13px}dialog{border:none;border-radius:18px;padding:25px;width:min(540px,95vw);color:inherit}dialog::backdrop{background:#17183166}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:22px 0}label{display:grid;gap:6px;font-size:13px;font-weight:600;min-width:0}label>*{font-weight:400;width:100%}.wide{grid-column:1/-1}.danger{color:#c33653;margin-right:auto}.empty{text-align:center;padding:55px 10px;color:var(--gray)}[hidden]{display:none!important}
+@media(max-width:1050px){.art{width:56px}.card{padding:14px}.cards{gap:8px}aside{width:214px;padding-inline:10px}main{margin-left:214px;padding:24px 16px}}
+@media(max-width:800px){aside{position:static;width:auto;padding:14px}.brand{margin:0 0 12px}.section{margin:6px}.foot{padding:0}.local{display:none}#folders{display:flex;overflow:auto}.nav{width:auto;flex:none}.foot button{width:auto}main{margin:0;padding:18px 12px}h1{font-size:22px}header{flex-wrap:wrap}.cards{margin:17px 0}.art{display:none}.card{padding:12px 8px;font-size:12px}.card strong{font-size:24px}.tools{padding:12px}td,th{padding:11px}td:last-child{position:sticky;right:0;background:white}}
+</style>
+<aside><div class="brand"><svg viewBox="0 0 36 36" fill="currentColor"><path d="M18 0 35 9 18 18 1 9Z M1 12 16.5 20.3V36L1 27Z M35 12 19.5 20.3V36L35 27Z"/></svg>VMbase</div>
+<div id="all"></div><div class="section line">ПАПКИ<button class="flat" data-add title="Создать папку" data-icon="plus"></button></div><div id="folders"></div><button data-add class="flat" style="color:var(--purple);margin-top:9px" data-icon="plus">Создать папку</button>
+<div class="foot"><button class="flat" id="clearDemo" data-icon="trash">Убрать примеры</button><div class="local row" data-icon="db">Данные в браузере</div></div></aside>
+<main><header><div class="row" style="min-width:0"><h1 class="clip" id="heading"></h1><button id="rename" class="flat" title="Изменить папку" data-icon="edit"></button></div><button class="primary" id="create" data-icon="plus">Добавить ВМ</button></header>
+<div class="cards" id="stats"></div><article><div class="tools line"><div class="search" data-icon="search"><input type="search" id="query" placeholder="Поиск по имени, IP или ОС" aria-label="Поиск"></div><select id="filter" aria-label="Статус"><option value="">Все статусы</option><option>Работает</option><option>Выключена</option></select></div>
+<div class="scroll"><table><thead><tr><th>Виртуальная машина</th><th>IP-адрес</th><th>Статус</th><th>Ресурсы</th><th>Папка</th><th></th></tr></thead><tbody id="list"></tbody></table></div><div id="empty" class="empty" hidden></div><footer id="total"></footer></article></main>
+<dialog id="modal"><form id="editor"><div class="line"><h2 id="title"></h2><button type="button" class="flat" id="close" aria-label="Закрыть" data-icon="close"></button></div><div class="fields" id="fields"></div><div class="row" style="justify-content:flex-end"><button type="button" class="flat danger" id="remove">Удалить</button><button type="button" id="cancel">Отмена</button><button class="primary">Сохранить</button></div></form></dialog>
+<script>
+const $=id=>document.getElementById(id),paths={plus:'M12 5v14M5 12h14',close:'M5 5l14 14M19 5L5 19',folder:'M2 6q0-2 2-2h5l3 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6',edit:'M4 16 17 3q1-1 4 2l-1 2L7 20l-5 1zM15 5l4 4',trash:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7',db:'M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0'}
+const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>'
+document.querySelectorAll('[data-icon]').forEach(e=>e.insertAdjacentHTML('afterbegin',icon(e.dataset.icon)))
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const key='vmbase-v1',on='Работает',off='Выключена',none='Без папки',uid=()=>crypto.randomUUID()
+let data={folders:['Production','Development','Тестирование','Инфраструктура'].map((name,i)=>({name,id:'f'+i,demo:true})),vms:['web-prod-01','db-prod-01','win-dev-01','api-dev-02','test-linux-01','dc-main-01','backup-01'].map((name,i)=>({name,id:'v'+i,demo:true,os:['Ubuntu 22.04 LTS','Debian 12','Windows Server 2022','Ubuntu 24.04 LTS','Debian 12','Windows Server 2019','Ubuntu 22.04 LTS'][i],ip:'192.168.1.'+[10,11,20,21,30,2,40][i],folder:'f'+[0,0,1,1,2,3,3][i],status:[2,4].includes(i)?off:on,cpu:[4,8,4,2,2,4,2][i],ram:[8,16,8,4,4,8,4][i],disk:[80,250,120,60,40,100,500][i]}))}
+try{data=JSON.parse(localStorage.getItem(key))||data}catch{alert('Не удалось прочитать локальные данные. Проверьте настройки браузера.')}
+let selected='*'
+function save(next,folder=selected){
+try{localStorage.setItem(key,JSON.stringify(next))}catch{alert('Не удалось сохранить изменения в браузере.');return}
+data=next;$('modal').close();selectFolder(folder)}
+function selectFolder(id){selected=id;$('query').value=$('filter').value='';render()}
+function art(i){
+let [top,left,right]=[['#d8cfff','#967cfa','#6f51dc'],['#baf3e2','#52cda9','#22a984'],['#e1e6f2','#abb6ce','#8694b2']][i]
+return '<svg class="art" viewBox="0 0 90 84">'+[36,20,4].map(y=>`<g transform="translate(5 ${y})" stroke="white" stroke-linejoin="round"><path fill="${left}" d="M4 16 40 32V45L4 29Z"/><path fill="${right}" d="M40 32 76 16V29L40 45Z"/><path fill="${top}" d="M4 16 40 0 76 16 40 32Z"/><path d="M12 26l13 6" stroke-width="3" stroke-linecap="round"/><circle cx="65" cy="28" r="1.6" fill="white"/></g>`).join('')+'</svg>'}
+function logo(os){
+if(/windows/i.test(os))return '<span class="os" style="background:#eaf4ff"><svg viewBox="0 0 20 20" fill="#188bec"><path d="M1 3 9 2v7H1zM10 2l9-1v8h-9zM1 10h8v8l-8-1zM10 10h9v9l-9-1z"/></svg></span>'
+if(/ubuntu/i.test(os))return '<span class="os" style="background:#fff0e9"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="#ee591b" stroke-width="4"/>'+[0,120,240].map(a=>'<circle transform="rotate('+a+' 12 12)" cx="3" cy="12" r="3" fill="#ee591b" stroke="white"/>').join('')+'</svg></span>'
+if(/debian/i.test(os))return '<span class="os" style="background:#fff0f5"><svg viewBox="0 0 24 24"><path fill="#ce1351" d="M14 24C-3 17 1 0 13 0c13 0 11 18 1 17-7-1-6-11 0-9-5 0-5 8 1 7 7-1 6-13-2-12C4 3 2 16 14 24"/></svg></span>'
+return '<span class="os">'+icon('grid')+'</span>'}
+function render(){
+const {folders,vms}=data,folderName=id=>folders.find(f=>f.id===id)?.name||none
+const nav=(id,name)=>`<button data-id="${id}" class="nav ${selected===id?'active':''}">${icon(id==='*'?'grid':'folder')}<span>${esc(name)}</span><small>${vms.filter(v=>id==='*'||v.folder===id).length}</small></button>`
+$('all').innerHTML=nav('*','Все машины');$('folders').innerHTML=folders.map(f=>nav(f.id,f.name)).join('')+nav('',none)
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>selectFolder(b.dataset.id))
+$('heading').textContent=selected==='*'?'Виртуальные машины':folderName(selected)
+$('rename').hidden=!selected||selected==='*'
+$('clearDemo').hidden=![...folders,...vms].some(x=>x.demo)
+let rows=vms.filter(v=>selected==='*'||selected===v.folder),running=rows.filter(v=>v.status===on).length
+$('stats').innerHTML=['Всего ВМ','Работают','Выключены'].map((t,i)=>`<div class="card line"><div>${t}<strong>${[rows.length,running,rows.length-running][i]}</strong></div>${art(i)}</div>`).join('')
+let q=$('query').value.trim().toLowerCase(),s=$('filter').value
+let visible=rows.filter(v=>(!s||v.status===s)&&[v.name,v.ip,v.os].join(' ').toLowerCase().includes(q))
+$('list').innerHTML=visible.map(v=>`<tr><td><div class="row">${logo(v.os)}<div class="clip"><b>${esc(v.name)}</b><small class="clip">${esc(v.os||'ОС не указана')}</small></div></div></td><td>${esc(v.ip||'—')}</td><td><span class="badge ${v.status===on?'on':''}">${esc(v.status)}</span></td><td>${esc(v.cpu||'—')} vCPU · ${esc(v.ram||'—')} ГБ RAM<small>Диск ${esc(v.disk||'—')} ГБ</small></td><td><div class="clip">${esc(folderName(v.folder))}</div></td><td><button class="flat" title="Изменить ВМ" aria-label="Изменить ${esc(v.name)}">${icon('edit')}</button></td></tr>`).join('')
+$('list').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>edit(false,visible[i]))
+$('empty').hidden=visible.length>0;$('empty').textContent=rows.length?'Совпадений нет. Попробуйте изменить поиск или фильтр.':'Здесь пока нет машин. Нажмите «Добавить ВМ».'
+$('total').textContent='Показано '+visible.length+' из '+rows.length}
+function edit(folder,obj){
+const form=$('editor'),kind=folder?'folders':'vms',v=obj||{folder:selected==='*'?'':selected}
+$('title').textContent=folder?(obj?'Изменить папку':'Новая папка'):(obj?'Изменить ВМ':'Новая виртуальная машина')
+const field=(label,k,attr='')=>`<label class="${k==='name'?'wide':''}">${label}<input name="${k}" value="${esc(v[k])}" ${attr}></label>`
+const pick=(label,k,pairs)=>`<label>${label}<select name="${k}">${pairs.map(([id,n])=>`<option value="${id}" ${id===v[k]?'selected':''}>${esc(n)}</option>`).join('')}</select></label>`
+const num='type="number" min="0.01" step="any"'
+$('fields').innerHTML=field(folder?'Название папки':'Имя ВМ','name','required maxlength="100"')+(folder?'':pick('Папка','folder',[['',none],...data.folders.map(f=>[f.id,f.name])])+pick('Статус','status',[[on,on],[off,off]])+field('Операционная система','os')+field('IP-адрес','ip')+field('vCPU','cpu','type="number" min="1"')+field('ОЗУ, ГБ','ram',num)+field('Диск, ГБ','disk',num)+'<label class="wide">Заметки<textarea rows="3" name="notes">'+esc(v.notes)+'</textarea></label>')
+$('remove').hidden=!obj
+$('remove').onclick=()=>{
+if(!confirm(folder?'Удалить папку? Машины останутся в разделе «Без папки».':'Удалить виртуальную машину?'))return
+let next={...data,[kind]:data[kind].filter(x=>x.id!==v.id)}
+if(folder)next.vms=data.vms.map(x=>x.folder===v.id?{...x,folder:''}:x)
+save(next,folder?'*':selected)}
+form.onsubmit=e=>{e.preventDefault()
+let item={id:v.id||uid(),...Object.fromEntries(new FormData(form))}
+item.name=item.name.trim()
+if(!item.name)return alert('Введите название.')
+if(folder&&[none,...data.folders.filter(f=>f.id!==v.id).map(f=>f.name)].some(n=>n.toLowerCase()===item.name.toLowerCase()))return alert('Такая папка уже есть.')
+let next={...data,[kind]:obj?data[kind].map(x=>x.id===v.id?item:x):[item,...data[kind]]}
+save(next,folder?item.id:selected==='*'?'*':item.folder)}
+$('modal').showModal();form.elements.namedItem('name').focus()}
+$('cancel').onclick=$('close').onclick=()=>$('modal').close()
+$('create').onclick=()=>edit(false)
+$('rename').onclick=()=>edit(true,data.folders.find(f=>f.id===selected))
+document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>edit(true))
+$('filter').onchange=$('query').oninput=render
+$('clearDemo').onclick=()=>{if(confirm('Удалить примеры? Созданные и отредактированные записи и нужные им папки сохранятся.')){
+let vms=data.vms.filter(v=>!v.demo)
+save({vms,folders:data.folders.filter(f=>!f.demo||vms.some(v=>v.folder===f.id)).map(f=>({...f,demo:false}))},'*')}}
+render()
+</script></html>
